@@ -1,0 +1,5 @@
+SHAHR-E FARSH — شهر فرش
+Version: 0.7.0-dev (Checkpoint 07)
+Engine target: Unity 6 / URP / Android landscape
+New feature: flashlight, finite battery, low-charge flicker, rechargeable battery pickups
+Status: development checkpoint; Unity compile and Android device verification pending.
